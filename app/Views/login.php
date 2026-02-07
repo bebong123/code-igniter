@@ -165,6 +165,11 @@
     </style>
 </head>
 <body>
+    <?php if (session()->getFlashdata('message')): ?>
+    <div style="color: #10b981; margin-bottom: 15px;">
+        <?= session()->getFlashdata('message') ?>
+    </div>
+<?php endif; ?>
     <div class="glass-panel">
         <div class="brand-icon">
             <i class="bi bi-shield-lock"></i>
@@ -178,7 +183,7 @@
             </div>
         <?php endif; ?>
 
-        <form method="POST">
+           <form method="POST" action="<?= site_url('login') ?>">
             <label class="form-label">Username</label>
             <div class="input-wrapper">
                 <i class="bi bi-person"></i>

@@ -169,7 +169,7 @@
 
     <?php echo $message; ?>
 
-    <form method="post" action="register.php">
+   <form method="POST" action="<?= site_url('register') ?>">
         <div class="input-group">
             <label>Username</label>
             <div class="input-wrapper">
